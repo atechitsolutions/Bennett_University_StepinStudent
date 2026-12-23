@@ -1,0 +1,1 @@
+package com.stepinstudent.bennett; import org.springframework.boot.SpringApplication;import org.springframework.boot.autoconfigure.SpringBootApplication; @SpringBootApplication public class BennettLeadsApplication{public static void main(String[]a){SpringApplication.run(BennettLeadsApplication.class,a);}}
